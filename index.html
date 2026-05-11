@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Love ❤️</title>
+
+<style>
+body{
+    margin:0;
+    padding:0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg,#ff9a9e,#fad0c4);
+    overflow-x:hidden;
+    color:white;
+    text-align:center;
+}
+
+.container{
+    padding:40px 20px;
+}
+
+h1{
+    font-size:3rem;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow{
+    from{ text-shadow:0 0 10px white; }
+    to{ text-shadow:0 0 25px pink; }
+}
+
+.message{
+    margin-top:20px;
+    font-size:1.3rem;
+    line-height:2rem;
+}
+
+.memory{
+    margin-top:40px;
+    padding:20px;
+    background:rgba(255,255,255,0.15);
+    border-radius:20px;
+    backdrop-filter: blur(10px);
+}
+
+.note{
+    margin-top:20px;
+    padding:15px;
+    background:rgba(255,255,255,0.12);
+    border-radius:15px;
+}
+
+.heart{
+    position:fixed;
+    color:white;
+    animation: float 6s linear infinite;
+}
+
+@keyframes float{
+    from{
+        transform:translateY(100vh);
+        opacity:1;
+    }
+    to{
+        transform:translateY(-10vh);
+        opacity:0;
+    }
+}
+
+button{
+    margin-top:30px;
+    padding:15px 30px;
+    border:none;
+    border-radius:30px;
+    background:white;
+    color:#ff4b6e;
+    font-size:1rem;
+    cursor:pointer;
+    font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>For You ❤️</h1>
+
+<div class="message">
+20 May... <br>
+The day I kissed you for the first time 💋<br><br>
+
+That moment is still my favorite memory forever ✨
+</div>
+
+<div class="memory">
+<h2>My Shayari 🌸</h2>
+
+<p>
+तेरी मुस्कान में मेरा सुकून बसता है,<br>
+तेरे साथ हर दिन खूबसूरत लगता है।<br><br>
+
+20 May सिर्फ एक Date नहीं मेरे लिए,<br>
+उस दिन मेरा दिल सच में तुझमें बसता है ❤️
+</p>
+</div>
+
+<div class="note">
+💌 When you miss me, open this website.
+</div>
+
+<div class="note">
+🌷 You are my favorite notification forever.
+</div>
+
+<div class="note">
+✨ I love you more everyday.
+</div>
+
+<button onclick="loveAlert()">Click Me ❤️</button>
+
+</div>
+
+<script>
+function loveAlert(){
+    alert("You are the best thing in my life ❤️");
+}
+
+for(let i=0;i<30;i++){
+    let heart=document.createElement("div");
+    heart.classList.add("heart");
+    heart.innerHTML="❤️";
+    heart.style.left=Math.random()*100+"vw";
+    heart.style.animationDuration=(3+Math.random()*5)+"s";
+    heart.style.fontSize=(15+Math.random()*30)+"px";
+    document.body.appendChild(heart);
+}
+</script>
+
+</body>
+</html>
